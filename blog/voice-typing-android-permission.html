@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voice Typing Android Permission: What Each One Does (2026)</title>
+<meta name="description" content="Voice typing on Android asks for permissions. See what the microphone, Accessibility and display-over-other-apps permissions do, how to change them, and what DictoKey says it uses. Checked 2026-11-27.">
+<meta name="keywords" content="voice typing android permission, microphone permission android, accessibility permission dictation, display over other apps, dictation app permissions">
+<meta name="author" content="DictoKey Team">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://dictokey.com/blog/voice-typing-android-permission.html">
+<meta property="og:title" content="Voice Typing Android Permission: What Each One Does (2026)">
+<meta property="og:description" content="Microphone, Accessibility and display-over-other-apps permissions for voice typing on Android, explained with sources.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dictokey.com/blog/voice-typing-android-permission.html">
+<meta property="og:image" content="https://dictokey.com/og-image.png">
+<meta property="og:site_name" content="DictoKey">
+<meta property="article:published_time" content="2026-11-27">
+<meta property="article:modified_time" content="2026-11-27">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Voice Typing Android Permission (2026)">
+<meta name="twitter:description" content="What each permission does when you dictate on Android, and how to change it.">
+<meta name="twitter:image" content="https://dictokey.com/og-image.png">
+
+<!-- Schema: Article -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Voice Typing Android Permission: What Each One Does (2026)",
+  "description": "Voice typing on Android asks for permissions. See what the microphone, Accessibility and display-over-other-apps permissions do, how to change them, and what DictoKey says it uses. Checked 2026-11-27.",
+  "author": {"@type": "Organization", "name": "DictoKey Team", "url": "https://dictokey.com"},
+  "publisher": {"@type": "Organization", "name": "DictoKey", "url": "https://dictokey.com"},
+  "datePublished": "2026-11-27T08:00:00+00:00",
+  "dateModified": "2026-11-27T08:00:00+00:00",
+  "mainEntityOfPage": "https://dictokey.com/blog/voice-typing-android-permission.html",
+  "image": "https://dictokey.com/og-image.png"
+}
+</script>
+
+<!-- Schema: BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://dictokey.com"},
+    {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://dictokey.com/blog/"},
+    {"@type": "ListItem", "position": 3, "name": "Voice Typing Android Permission", "item": "https://dictokey.com/blog/voice-typing-android-permission.html"}
+  ]
+}
+</script>
+
+<!-- Schema: FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Why does voice typing need the microphone permission?", "acceptedAnswer": {"@type": "Answer", "text": "Dictation turns what you say into text, so the app has to hear you. Android lets you choose how long to allow it: Google's help page lists Allow only while using the app, Ask every time and Don't allow. Gboard's help page offers While using app, Only this time and Don't allow when its voice toolbar asks."}},
+    {"@type": "Question", "name": "Is it safe to give a dictation app the Accessibility permission?", "acceptedAnswer": {"@type": "Answer", "text": "Treat it like any powerful permission: grant it only to an app you trust and read what it says it does. DictoKey states that its Accessibility permission shows the bubble, inserts your dictated text and reads the active field on your phone (for Previous / Next and spacing); that text is sent only when you drop the bubble on Translate, Correct or Emojis, and it is not stored. It does not record keystrokes or monitor activity."}},
+    {"@type": "Question", "name": "Does DictoKey work in banking apps and password fields?", "acceptedAnswer": {"@type": "Answer", "text": "No. Password fields and sensitive apps (banks, password managers and crypto wallets) are blocked automatically, so DictoKey works in most apps, not all of them."}},
+    {"@type": "Question", "name": "Can I take a permission back later?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Open Settings, tap Apps, choose the app, tap Permissions and change the one you want. Special permissions such as display over other apps are managed from Settings > Apps > Special app access, according to Android's developer documentation."}},
+    {"@type": "Question", "name": "Can I dictate without giving any extra permission?", "acceptedAnswer": {"@type": "Answer", "text": "Gboard's microphone only asks for the microphone permission when you use it, per Google's help page. DictoKey has two independent ways to dictate, a keyboard and a floating bubble, so if one is not available the other still works. Both need an internet connection."}},
+    {"@type": "Question", "name": "Is DictoKey free?", "acceptedAnswer": {"@type": "Answer", "text": "There is a free plan with no account: 100 dictations a day in your first week, then 30 a day. Premium is about $7.50/month or about $55 per year, with a 7-day free trial."}}
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<!-- v1.0.0 — 2026-11-27 — content engine: voice typing android permission (sources checked 2026-11-27) -->
+<style>
+:root {
+  --bg: #0b0d14; --surface: #11141c; --surface2: #1a1e28;
+  --border: rgba(238,240,245,.08); --accent: #8f80ff; --accent2: #8f80ff;
+  --text: #eef0f5; --muted: #a3a9b8; --mono: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; --sans: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0;}
+body { background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.7; overflow-x: hidden;}
+body::before { content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background: transparent;}
+body > * { position: relative; z-index: 1;}
+nav { display: flex; justify-content: space-between; align-items: center; padding: 16px 32px; border-bottom: 1px solid var(--border); background: rgba(11,13,20,.85); backdrop-filter: blur(20px); position: sticky; top: 0; z-index: 100;}
+.logo { font-family: var(--mono); font-weight: 700; font-size: 18px; text-decoration: none; color: var(--text);}
+.logo span { color: var(--accent);}
+.nav-links { display: flex; gap: 12px; align-items: center;}
+.nav-links a { color: var(--text); text-decoration: none; font-size: 14px; padding: 8px 16px; border-radius: 8px; transition: all .2s;}
+.nav-links a:hover { background: var(--surface2);}
+.nav-links .cta-nav { border: 1px solid var(--accent); padding: 8px 20px;}
+.nav-links .cta-nav:hover { background: var(--accent);}
+.breadcrumb { max-width: 820px; margin: 24px auto 0; padding: 0 24px; font-size: 13px; color: var(--muted);}
+.breadcrumb a { color: var(--accent); text-decoration: none;}
+.breadcrumb a:hover { text-decoration: underline;}
+.breadcrumb span { margin: 0 6px;}
+article { max-width: 820px; margin: 0 auto; padding: 40px 24px 80px;}
+article h1 { font-size: clamp(28px, 4vw, 42px); font-weight: 700; line-height: 1.2; margin-bottom: 16px;}
+article h1 em { font-style: normal; color: inherit;}
+.article-meta { font-size: 14px; color: var(--muted); margin-bottom: 40px; padding-bottom: 24px; border-bottom: 1px solid var(--border);}
+.tldr { background: #11141c; border: 1px solid rgba(143,128,255,.2); border-radius: 12px; padding: 24px 28px; margin: 24px 0 40px;}
+.tldr strong { color: var(--accent2);}
+.tldr p { margin-bottom: 12px;}
+.tldr p:last-child { margin-bottom: 0;}
+article h2 { font-size: 26px; font-weight: 700; margin: 48px 0 16px; color: var(--text);}
+article h3 { font-size: 20px; font-weight: 600; margin: 32px 0 12px; color: var(--accent);}
+article p { font-size: 16px; color: #c9cdd6; margin-bottom: 18px;}
+article ul, article ol { margin: 0 0 18px 24px; color: #c9cdd6;}
+article li { margin-bottom: 8px; font-size: 16px;}
+article a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere;}
+article a:hover { text-decoration: underline;}
+strong { color: var(--text);}
+.table-wrap { overflow-x: auto; margin: 32px 0; border-radius: 12px; border: 1px solid var(--border);}
+.table-wrap table { width: 100%; border-collapse: collapse; min-width: 560px;}
+.table-wrap th, .table-wrap td { padding: 14px 18px; text-align: left; font-size: 14px; border-bottom: 1px solid var(--border); vertical-align: top;}
+.table-wrap thead th { background: var(--surface2); font-weight: 600; font-size: 15px; color: var(--text);}
+.table-wrap td { color: #b4b9c5;}
+.table-wrap .pro-col { background: rgba(143,128,255,.08); color: var(--accent); font-weight: 600;}
+.table-wrap .pro-col-cell { background: rgba(143,128,255,.04); color: var(--text); font-weight: 500;}
+.table-wrap tr:last-child td, .table-wrap tr:last-child th { border-bottom: none;}
+.table-note { font-size: 13px; color: var(--muted);}
+.sources li { font-size: 14px;}
+.cta-banner { background: #11141c; border: 1px solid rgba(143,128,255,.2); border-radius: 16px; padding: 40px 32px; text-align: center; margin: 48px 0;}
+.cta-banner h3 { color: var(--text); font-size: 24px; margin: 0 0 12px;}
+.cta-banner p { color: var(--muted); margin-bottom: 24px; max-width: 500px; margin-left: auto; margin-right: auto;}
+.cta-btn { display: inline-block; padding: 14px 36px; background: #5b49e0; color: #fff !important; font-weight: 600; font-size: 16px; border-radius: 10px; text-decoration: none; transition: transform .2s, box-shadow .2s;}
+.cta-btn:hover { box-shadow: none; text-decoration: none;}
+.cta-sub { display: block; margin-top: 14px; font-size: 13px; color: var(--muted);}
+.faq-section { margin: 48px 0;}
+.faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; margin-bottom: 12px; overflow: hidden;}
+.faq-question { padding: 18px 22px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-weight: 600; font-size: 15px; color: var(--text); transition: background .2s;}
+.faq-question:hover { background: var(--surface2);}
+.faq-question::after { content: '+'; font-size: 20px; font-weight: 300; color: var(--accent); transition: transform .2s;}
+.faq-item.open .faq-question::after { content: '−';}
+.faq-answer { max-height: 0; overflow: hidden; transition: max-height .3s ease, padding .3s ease;}
+.faq-item.open .faq-answer { max-height: 600px; padding: 0 22px 18px;}
+.faq-answer p { font-size: 15px; color: #a3a9b8; margin: 0;}
+.disclaimer { font-size: 13px; color: var(--muted); margin-top: 32px;}
+footer { border-top: 1px solid var(--border); padding: 40px 24px; text-align: center; color: var(--muted); font-size: 13px;}
+footer .footer-links { margin-bottom: 16px; display: flex; justify-content: center; flex-wrap: wrap; gap: 8px 24px;}
+footer .footer-links a { color: var(--muted); text-decoration: none; transition: color .2s;}
+footer .footer-links a:hover { color: var(--accent);}
+@media (max-width: 640px) {
+  nav { padding: 12px 16px;}
+  .nav-links a:not(.cta-nav) { display: none;}
+  .breadcrumb { padding: 0 16px;}
+  article { padding: 24px 16px 60px;}
+  article h2 { font-size: 22px;}
+  .cta-banner { padding: 28px 20px;}
+  .cta-btn { padding: 14px 24px;}
+  .faq-question { font-size: 14px; padding: 14px 16px;}
+  .tldr { padding: 20px 18px;}
+  .table-wrap table { min-width: 0;}
+  .table-wrap thead { display: none;}
+  .table-wrap tr { display: block; border-bottom: 1px solid var(--border); padding: 10px 0;}
+  .table-wrap tr:last-child { border-bottom: none;}
+  .table-wrap td { display: block; border-bottom: none; padding: 4px 16px;}
+  .table-wrap td[data-label]::before { content: attr(data-label); display: block; font-size: 12px; color: var(--muted);}
+}
+
+/* dk-theme v1.8.0 : aligne sur l'accueil (methode unslop, @heydamir, CC BY 4.0) */
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+:focus-visible { outline: 2px solid #8f80ff; outline-offset: 2px; border-radius: 4px; }
+h1 { font-weight: 500; letter-spacing: -0.02em; }
+h2 { font-weight: 500; letter-spacing: -0.01em; }
+h3 { font-weight: 600; letter-spacing: 0; }
+h1 em, h2 em { font-style: normal; color: inherit; -webkit-text-fill-color: currentColor; background: none; }
+nav { background: rgba(11,13,20,.92); border-bottom: 1px solid rgba(238,240,245,.08); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.logo, .nav-logo { font-family: inherit; font-weight: 600; font-size: 17px; line-height: 1; letter-spacing: 0; color: #eef0f5; display: inline-block; white-space: nowrap; text-decoration: none; }
+.logo span { color: inherit; }
+.logo::before, .nav-logo::before { content: ''; display: inline-block; vertical-align: -6px; width: 24px; height: 24px; flex-shrink: 0; margin-right: 8px; background: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Ccircle%20cx='12'%20cy='12'%20r='12'%20fill='%235b49e0'/%3E%3Cg%20fill='none'%20stroke='%23fff'%20stroke-width='1.8'%20stroke-linecap='round'%20transform='translate(5.4%205)%20scale(.55)'%3E%3Cpath%20d='M12%202a3%203%200%200%200-3%203v7a3%203%200%200%200%206%200V5a3%203%200%200%200-3-3Z'/%3E%3Cpath%20d='M19%2010v2a7%207%200%200%201-14%200v-2'/%3E%3Cline%20x1='12'%20x2='12'%20y1='19'%20y2='22'/%3E%3C/g%3E%3C/svg%3E") center / 24px 24px no-repeat; }
+.cta-nav, .nav-cta { background: #5b49e0; color: #fff !important; border: 0; border-radius: 8px; font-weight: 500; box-shadow: inset 0 1px 0 rgba(255,255,255,.12); }
+.cta-nav:hover, .nav-cta:hover { background: #6655ea; }
+.cta-btn, .cta, .cta-nav, .nav-cta, .nav-back { transition: background-color 150ms cubic-bezier(0.23,1,0.32,1), color 150ms cubic-bezier(0.23,1,0.32,1), transform 160ms cubic-bezier(0.23,1,0.32,1); }
+.cta-btn:active, .cta:active, .cta-nav:active, .nav-cta:active { transform: scale(.97); }
+@media (max-width: 640px) {
+  /* comme les articles du blog : sur smartphone, la nav garde le logo et le bouton Play (corrige un debordement a 430 px de tools/) */
+  .nav-links a:not(.cta-nav):not(.nav-cta) { display: none; }
+  .logo, .nav-logo { flex-shrink: 0; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="https://dictokey.com" class="logo">Dicto<span>Key</span></a>
+  <div class="nav-links">
+    <a href="https://dictokey.com">Home</a>
+    <a href="index.html">Blog</a>
+    <a href="https://dictokey.com/accessibility" class="cta-nav">Accessibility</a>
+  </div>
+</nav>
+
+<div class="breadcrumb">
+  <a href="https://dictokey.com">DictoKey</a><span>/</span>
+  <a href="index.html">Blog</a><span>/</span>
+  Voice Typing Android Permission
+</div>
+
+<article>
+  <h1><em>Voice Typing Android Permission:</em> What Each One Does and How to Change It</h1>
+  <div class="article-meta">Published November 27, 2026 &middot; DictoKey Team &middot; 6 min read</div>
+
+  <div class="tldr">
+    <p><strong>Short answer.</strong> Voice typing always needs the microphone permission, because the app has to hear you. Some dictation apps also ask for the Accessibility permission, to insert text into other apps, or for &ldquo;display over other apps&rdquo;, to show a floating button. You can review or withdraw each one in Android Settings at any time, and a good app should tell you what it does with it.</p>
+    <p><a href="https://play.google.com/store/apps/details?id=com.dictokey.app&amp;referrer=utm_source%3Ddictokey-site%26utm_medium%3Dblog%26utm_campaign%3Dvoice-typing-android-permission%26utm_content%3Dintro">&rarr; Get DictoKey on Google Play</a> (free plan: 100 dictations a day the first week, then 30 a day; no account needed).</p>
+  </div>
+
+  <p>A permission prompt in the middle of setting up a dictation app can feel abrupt, especially when the app is meant to help you type less. This page explains the three permissions people meet most often, using Google and Android documentation checked on November 27, 2026. We make DictoKey, so we also say plainly what its permission does and where Gboard may be the simpler choice.</p>
+
+  <h2>The microphone permission</h2>
+  <p>Any voice typing tool must record your speech to turn it into text. Google&rsquo;s Android help page says you can pick, for the microphone, <strong>Allow only while using the app</strong>, <strong>Ask every time</strong> or <strong>Don&rsquo;t allow</strong>. With &ldquo;Ask every time&rdquo;, the app asks each time you open it. With &ldquo;Don&rsquo;t allow&rdquo;, the app cannot use the microphone, even when you are using it, so dictation will not work.</p>
+  <p>Gboard&rsquo;s help page describes a similar prompt when you tap the microphone on its voice toolbar: <strong>While using app</strong> allows voice recording any time you use the app, <strong>Only this time</strong> allows it once, and <strong>Don&rsquo;t allow</strong> does not allow it. For a dictation app you use daily, &ldquo;while using the app&rdquo; is the least repetitive choice. If you prefer to be asked each time, that works too, with one extra tap.</p>
+
+  <h2>The Accessibility permission</h2>
+  <p>Android&rsquo;s accessibility services are the part of the system that lets an app interact with other apps, which is why a floating dictation button can put text where your cursor is. This is a powerful permission, so it deserves a careful read. Here is what DictoKey states: the Accessibility permission shows the bubble, inserts your dictated text and reads the active field on your phone (for Previous / Next and spacing). That text is sent only when you drop the bubble on Translate, Correct or Emojis, and it is not stored. It does not record keystrokes or monitor your activity. Password fields and sensitive apps (banks, password managers, crypto wallets) are blocked.</p>
+  <p>The permission works alongside TalkBack: the bubble does not compete with the screen reader for control of the screen. If you would rather not grant it, DictoKey also has a standard Android keyboard you can dictate with, and the two ways of dictating are independent. For another example of an accessibility feature with its own permissions, Google&rsquo;s Voice Access page says it requires microphone permission to hear and execute your spoken commands, and notes that if your device is awake and unlocked, anyone can control it with their voice.</p>
+
+  <h2>Display over other apps</h2>
+  <p>A floating button that stays on top of your keyboard or messaging app is the kind of feature Android&rsquo;s developer documentation lists as a <em>special permission</em>, under &ldquo;displaying and drawing over other apps&rdquo;. Unlike the microphone, there is no pop-up dialog: you grant it from the Special app access page, found under Settings &gt; Apps &gt; Special app access. Google tells developers to explain why they need it before sending you there, and to let you say no. If an app cannot get it, it should still offer whatever it can without it.</p>
+  <p>Exact menu names vary between brands and Android versions, so use Settings search for &ldquo;special app access&rdquo; or &ldquo;over other apps&rdquo; if the path differs on your phone.</p>
+
+  <h2>Comparison: what each permission is for</h2>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Question</th>
+          <th>Microphone</th>
+          <th>Accessibility</th>
+          <th class="pro-col">Display over other apps</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>What it is for</strong></td>
+          <td data-label="Microphone">Hearing your speech</td>
+          <td data-label="Accessibility">Interacting with other apps (DictoKey: showing the bubble, inserting text, reading the active field)</td>
+          <td data-label="Display over other apps" class="pro-col-cell">Showing a floating element above other apps</td>
+        </tr>
+        <tr>
+          <td><strong>How you grant it</strong></td>
+          <td data-label="Microphone">Prompt, or Settings &gt; Apps &gt; app &gt; Permissions</td>
+          <td data-label="Accessibility">Settings &gt; Accessibility (see Google&rsquo;s accessibility help)</td>
+          <td data-label="Display over other apps" class="pro-col-cell">Settings &gt; Apps &gt; Special app access, no pop-up dialog</td>
+        </tr>
+        <tr>
+          <td><strong>Can you take it back</strong></td>
+          <td data-label="Microphone">Yes, same Permissions screen</td>
+          <td data-label="Accessibility">Yes, turn the service off in the same place</td>
+          <td data-label="Display over other apps" class="pro-col-cell">Yes, from Special app access</td>
+        </tr>
+        <tr>
+          <td><strong>Choices offered</strong></td>
+          <td data-label="Microphone">Only while using the app, ask every time, don&rsquo;t allow</td>
+          <td data-label="Accessibility">On or off</td>
+          <td data-label="Display over other apps" class="pro-col-cell">On or off</td>
+        </tr>
+        <tr>
+          <td><strong>DictoKey</strong></td>
+          <td data-label="Microphone">Needed to dictate. <a href="https://play.google.com/store/apps/details?id=com.dictokey.app&amp;referrer=utm_source%3Ddictokey-site%26utm_medium%3Dblog%26utm_campaign%3Dvoice-typing-android-permission%26utm_content%3Dtable">Google Play</a></td>
+          <td data-label="Accessibility">Described above; sensitive apps blocked</td>
+          <td data-label="Display over other apps" class="pro-col-cell">The bubble floats above other apps</td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+  <p class="table-note">A dash (&mdash;) means we did not find the figure on an official page when we checked. Menu names vary by brand and Android version.</p>
+
+  <h2>A calm way to set it up</h2>
+  <ol>
+    <li>Install the app and read each prompt rather than tapping through.</li>
+    <li>Grant the microphone permission first; nothing works without it.</li>
+    <li>Add the Accessibility or overlay permission only if you want the floating bubble.</li>
+    <li>Test in a harmless place, such as a notes app, before using it in a message.</li>
+    <li>Come back to Settings &gt; Apps &gt; your app &gt; Permissions if anything feels unexpected.</li>
+  </ol>
+
+  <h2>What DictoKey does not do</h2>
+  <p>It needs an internet connection, because transcription happens in the cloud. It runs on Android 10 and later, not on iPhone or Mac. It works in most apps, not all, since banks, password managers and crypto wallets are blocked on purpose. Privacy: GDPR compliant, no ads and no recordings stored. The free plan is limited to 100 dictations a day in the first week and 30 a day after.</p>
+
+  <h2>Who should pick what</h2>
+  <ul>
+    <li><strong>Pick Gboard&rsquo;s microphone</strong> if you only want to dictate occasionally in your keyboard: it asks for the microphone, per Google&rsquo;s help page, and is already on many phones.</li>
+    <li><strong>Pick Voice Access</strong> if you want to control the whole phone by voice, not only dictate, and you are comfortable with the warning that anyone nearby can issue commands while the device is unlocked.</li>
+    <li><strong>Pick DictoKey</strong> if you want a floating bubble above the keyboard you already use, automatic punctuation and translation, and you are comfortable with the permission described above. See our <a href="https://dictokey.com/accessibility">accessibility page</a>.</li>
+  </ul>
+
+  <p>Related reading: <a href="how-to-enable-voice-typing-android.html">how to enable voice typing on Android</a>, <a href="gboard-voice-typing-not-working.html">Gboard voice typing not working</a> and <a href="voice-dictation-button-any-keyboard-android.html">a dictation button over any keyboard</a>.</p>
+
+  <div class="cta-banner">
+    <h3>Dictate on Your Terms</h3>
+    <p>A voice keyboard plus a floating bubble, with sensitive apps blocked.</p>
+    <a href="https://play.google.com/store/apps/details?id=com.dictokey.app&amp;referrer=utm_source%3Ddictokey-site%26utm_medium%3Dblog%26utm_campaign%3Dvoice-typing-android-permission%26utm_content%3Dcta-bottom" class="cta-btn">Get DictoKey on Google Play</a>
+    <span class="cta-sub">Free: 100 dictations a day your first week, then 30 a day. Premium with a 7-day free trial. Internet required.</span>
+  </div>
+
+  <div class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">Why does voice typing need the microphone permission?</div>
+      <div class="faq-answer">
+        <p>Dictation turns what you say into text, so the app has to hear you. Android lets you choose how long to allow it: Google's help page lists Allow only while using the app, Ask every time and Don't allow. Gboard's help page offers While using app, Only this time and Don't allow when its voice toolbar asks.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Is it safe to give a dictation app the Accessibility permission?</div>
+      <div class="faq-answer">
+        <p>Treat it like any powerful permission: grant it only to an app you trust and read what it says it does. DictoKey states that its Accessibility permission shows the bubble, inserts your dictated text and reads the active field on your phone (for Previous / Next and spacing); that text is sent only when you drop the bubble on Translate, Correct or Emojis, and it is not stored. It does not record keystrokes or monitor activity.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Does DictoKey work in banking apps and password fields?</div>
+      <div class="faq-answer">
+        <p>No. Password fields and sensitive apps (banks, password managers and crypto wallets) are blocked automatically, so DictoKey works in most apps, not all of them.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Can I take a permission back later?</div>
+      <div class="faq-answer">
+        <p>Yes. Open Settings, tap Apps, choose the app, tap Permissions and change the one you want. Special permissions such as display over other apps are managed from Settings > Apps > Special app access, according to Android's developer documentation.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Can I dictate without giving any extra permission?</div>
+      <div class="faq-answer">
+        <p>Gboard's microphone only asks for the microphone permission when you use it, per Google's help page. DictoKey has two independent ways to dictate, a keyboard and a floating bubble, so if one is not available the other still works. Both need an internet connection.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">Is DictoKey free?</div>
+      <div class="faq-answer">
+        <p>There is a free plan with no account: 100 dictations a day in your first week, then 30 a day. Premium is about $7.50/month or about $55 per year, with a 7-day free trial.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>Sources</h2>
+  <p>Checked on 2026-11-27.</p>
+  <ul class="sources">
+    <li><a href="https://support.google.com/android/answer/9431959" rel="noopener" target="_blank">Google &mdash; Change app permissions on Android</a></li>
+    <li><a href="https://support.google.com/gboard/answer/2781851" rel="noopener" target="_blank">Google &mdash; Type with your voice (Gboard)</a></li>
+    <li><a href="https://support.google.com/accessibility/android/answer/6151848" rel="noopener" target="_blank">Google &mdash; Voice Access</a></li>
+    <li><a href="https://developer.android.com/training/permissions/requesting-special" rel="noopener" target="_blank">Android Developers &mdash; Request special permissions</a></li>
+    <li><a href="https://dictokey.com/accessibility">DictoKey &mdash; Accessibility</a></li>
+  </ul>
+
+  <p class="disclaimer">Android, Gboard and Voice Access are trademarks of their respective owners. DictoKey is an independent app, not affiliated with or endorsed by them.</p>
+
+</article>
+
+<footer>
+  <div class="footer-links">
+    <a href="https://dictokey.com">Home</a>
+    <a href="index.html">Blog</a>
+    <a href="https://dictokey.com/accessibility">Accessibility</a>
+    <a href="typing-with-one-finger-android.html">Typing With One Finger</a>
+    <a href="gboard-voice-typing-alternative.html">Gboard Alternatives</a>
+  </div>
+  <p>&copy; 2026 DictoKey. All rights reserved.</p>
+</footer>
+
+<!-- FAQ Accordion -->
+<script>
+document.querySelectorAll('.faq-question').forEach(function(q) {
+  q.addEventListener('click', function() {
+    var item = this.parentElement;
+    var wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i) { i.classList.remove('open'); });
+    if (!wasOpen) item.classList.add('open');
+  });
+});
+</script>
+
+</body>
+</html>

@@ -11,7 +11,7 @@
 - [x] `how-to-enable-voice-typing-android` (20/11 : 1482 mots, FAQ 6, 3 sources) — « voice typing android enable » (pas à pas Gboard, Samsung, puis option bulle DictoKey ; captures décrites, pas de promesse « every app »)
 - [x] `voice-to-text-android-messages` (23/11 : 1386 mots, FAQ 6, 2 sources) — « voice to text on android messages » (Google Messages / SMS ; dicter, ponctuation, envoyer ; ≠ page WhatsApp)
 - [x] `does-typing-make-arthritis-worse` (25/11 : 1387 mots, FAQ 6, 6 sources) — « does typing make arthritis worse » / « is typing bad for arthritis » (page d'information prudente, sources médicales officielles datées, AUCUNE promesse médicale ; réduire la frappe : dictée Gboard, Voice Access, DictoKey ; lien vers voice-typing-for-arthritis-hand-pain)
-- [ ] `voice-typing-android-permission` — « voice typing android permission » (micro, accessibilité, superposition : à quoi sert chaque autorisation, comment l'accorder ; formulations FACTS § Accessibilité OBLIGATOIRES)
+- [x] `voice-typing-android-permission` (27/11 : 1439 mots, FAQ 6, 4 sources) — « voice typing android permission » (micro, accessibilité, superposition : à quoi sert chaque autorisation, comment l'accorder ; formulations FACTS § Accessibilité OBLIGATOIRES)
 - [ ] `dictation-app-for-writers-android` — « dictation app for writers » (écrire un brouillon long à la voix sur Android : Gboard, Wispr, DictoKey ; limites honnêtes)
 
 - [x] `samsung-voice-typing-alternative` — « Samsung voice typing alternative » (frustration Samsung Keyboard voice input ; comparer Samsung voice input, Gboard, DictoKey, Wispr Flow Android) — ⚠️ ne pas cannibaliser `ai-voice-dictation-samsung-android.html` : celle-ci = « remplacer la dictée Samsung », l'autre = « IA sur Samsung »
