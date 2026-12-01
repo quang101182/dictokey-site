@@ -30,7 +30,10 @@
 - **Réécriture IA** du texte dicté et **traduction en temps réel**. **51 langues** (vérifié 18/10/2026 : `data/Language.kt` liste 52 entrées dont « auto » ; l'app affiche « x/51 »). ⛔ Ne plus écrire « 52 ».
 - **Bulle réglable** : taille, opacité, position ancrée, activable app par app.
 - **La bulle (refonte de l'app 2.74, vérifiée sur la 2.74.10 le 22/10/2026)** : une pilule à deux moitiés, langue | micro.
-  Toucher le micro = dicter ; appui long = dicter puis traduire (réglable). Toucher la moitié langue = un menu : langue de
+  Toucher le micro = dicter ; appui long = dicter puis traduire (réglable). **À partir de l'app 2.81 (en production : voir `dictokey/HANDOFF.md`)** : après l'appui
+  long, on RELÂCHE puis on parle, mains libres (toucher la bulle pour finir) ; l'ancien « parler en restant appuyé » reste
+  un réglage. Un appui plus long (2e vibration) traduit vers une **3e langue facultative**, choisie dans Mes langues.
+  ⛔ Ne plus écrire « restez appuyé pendant que vous parlez » comme geste par défaut. Toucher la moitié langue = un menu : langue de
   dictée et de traduction (inversion en un geste), style, Emojis, copier la dernière dictée, Interprète, traduire le
   presse-papiers. **Glisser la bulle** fait apparaître un panneau : Précédent · Traduire · Corriger · Emojis · Suivant —
   lâcher la bulle dessus agit sur le texte déjà écrit dans le champ (Précédent / Suivant = retour arrière comme au clavier).
