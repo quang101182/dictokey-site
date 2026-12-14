@@ -8,6 +8,9 @@
 
 > 🎯 **Lot du 18/11/2026 — demande PROUVÉE** (suggestions Google US relevées le 18/11 par Claude en session ; public = gens
 > pour qui taper est difficile, + intentions pratiques Android). Vérifier quand même le doublon avant d'écrire (GUIDE).
+> 🎯 **14/12/2026 (Claude en session)** : seul concurrent cité par les IA sans comparatif sur le site (panel du 14/12/2026 : Google Voice Access = 4e concurrent le plus cité).
+- [x] `google-voice-access-vs-dictokey` (14/12 : 1769 mots, FAQ 6, 3 sources + page DictoKey) — « Voice Access vs DictoKey » / « Google Voice Access alternative for dictation » (contrôle du téléphone vs dictée ; quand choisir l'un ou l'autre ; usage conjoint non documenté → dit tel quel)
+
 - [x] `how-to-enable-voice-typing-android` (20/11 : 1482 mots, FAQ 6, 3 sources) — « voice typing android enable » (pas à pas Gboard, Samsung, puis option bulle DictoKey ; captures décrites, pas de promesse « every app »)
 - [x] `voice-to-text-android-messages` (23/11 : 1386 mots, FAQ 6, 2 sources) — « voice to text on android messages » (Google Messages / SMS ; dicter, ponctuation, envoyer ; ≠ page WhatsApp)
 - [x] `does-typing-make-arthritis-worse` (25/11 : 1387 mots, FAQ 6, 6 sources) — « does typing make arthritis worse » / « is typing bad for arthritis » (page d'information prudente, sources médicales officielles datées, AUCUNE promesse médicale ; réduire la frappe : dictée Gboard, Voice Access, DictoKey ; lien vers voice-typing-for-arthritis-hand-pain)
