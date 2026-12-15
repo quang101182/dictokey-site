@@ -1,4 +1,4 @@
-"""ajouter_videos.py v1.0.0 (09/12/2026) — insère sous le « Short answer » d'une page du blog la vidéo YouTube DictoKey du
+"""ajouter_videos.py v1.1.0 (15/12/2026 : vidéo n° 6 SMS ; v1.0.0 09/12/2026) — insère sous le « Short answer » d'une page du blog la vidéo YouTube DictoKey du
 même sujet (bloc léger : miniature + lecteur youtube-nocookie chargé AU CLIC seulement, aucun cookie avant).
 Né du bilan YouTube du 09/12 (dictokey/video-youtube/BILAN-YOUTUBE-2026-12-09.md) : 27 vues en 1 mois, faute d'exposition ;
 le site amène ses propres visiteurs aux vidéos. Idempotent (marqueur dk-video). Met à jour dateModified, modified_time, sitemap.
@@ -6,12 +6,13 @@ Usage : python _engine/ajouter_videos.py [--dry]"""
 import re, sys
 from pathlib import Path
 ICI = Path(__file__).resolve().parent.parent
-JOUR = "2026-12-09"
+JOUR = "2026-12-15"
 VIDEOS = {  # page -> (id YouTube, phrase d'intro)
     "how-to-enable-voice-typing-android": ("hicj1HfBfCo", "Turning on voice typing on Android and getting punctuation added automatically, step by step."),
     "gboard-voice-typing-not-working": ("E4Qa0fQgPsA", "The microphone is missing from the keyboard: the checks to make, step by step."),
     "samsung-voice-typing-not-working": ("u373e1erueA", "Turning on voice typing on a Samsung Galaxy, and what to do when it does not work."),
     "voice-typing-for-parkinsons-tremors": ("sMpa2BSfUMg", "Writing on your phone with your voice when your hands hurt or shake."),
+    "voice-to-text-android-messages": ("LDZhnC6NcT4", "Sending a text message with your voice on Android, step by step."),
     "wispr-flow-alternative": ("UZhoO3CHB2k", "A free alternative to Wispr Flow on Android, without an account, shown on a real phone."),
 }
 SCRIPT = ('<script>document.querySelectorAll(".dk-video a[data-id]").forEach(function(a){a.addEventListener("click",function(e){'
