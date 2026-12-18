@@ -133,7 +133,7 @@ nav { background: rgba(11,13,20,.92); border-bottom: 1px solid rgba(238,240,245,
 
 <div class="privacy-container">
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: October 22, 2026</p>
+    <p class="updated">Last updated: December 18, 2026</p>
 
     <div class="highlight-box">
         <p><strong>In short</strong> — No account, no ads. Your voice is sent to a speech-to-text service to be turned into text, then discarded: we never store your audio. We use Google Firebase to measure how the app is used and to detect crashes. You can delete your data from the app at any time.</p>
@@ -165,6 +165,7 @@ nav { background: rgba(11,13,20,.92); border-bottom: 1px solid rgba(238,240,245,
         <li>your plan (free or premium) and, if you subscribe, the Google Play purchase reference, so your subscription can be restored (kept up to 2 years);</li>
         <li>usage counters per day — number of dictations and words, audio duration, languages and modes used, response time (kept 90 days).</li>
     </ul>
+    <p>For the floating bubble only, DictoKey sends the declared result of each insertion attempt (inserted, kept aside, no active field, no input connection or other failure) and technical signals such as whether the keyboard returned in less than 1 second. These diagnostics never include your dictated text, the name of the app or the contents of the field. We keep them with your device identifier for 35 days to measure insertion reliability and fix problems.</p>
     <p>When a new device registers, its IP address is kept for at most 25 hours to limit abuse. We do not sell or share this data.</p>
 
     <h2>5. Analytics and crash reports (Google Firebase)</h2>
@@ -185,6 +186,7 @@ nav { background: rgba(11,13,20,.92); border-bottom: 1px solid rgba(238,240,245,
         <li>Reading the state of the focused field (empty, filled, password-type) to choose the right action.</li>
         <li>Reading the text of the focused field <strong>on your phone</strong>, for <em>Previous</em> / <em>Next</em> (the bubble's undo history, kept in memory on your phone) and to add a space when a dictation follows existing text. This reading stays on the device and is never sent.</li>
         <li>Sending the text of the focused field <strong>only when you drop the bubble on <em>Translate</em>, <em>Correct</em> or <em>Emojis</em></strong>, to transform it as described in section 3 — the same processing as the keyboard buttons. The bubble asks for your consent before the first use.</li>
+        <li>The only accessibility-related diagnostics sent automatically are the declared insertion result and the technical signals described in section 4. They contain neither text nor app names.</li>
         <li>Detecting when a sensitive app is in the foreground and automatically blocking insertion to protect you.</li>
     </ul>
 
@@ -211,6 +213,7 @@ nav { background: rgba(11,13,20,.92); border-bottom: 1px solid rgba(238,240,245,
     <ul>
         <li><strong>"Delete my data"</strong> in the app settings deletes your device record on our server (identifier, plan, access token, daily limits) and the identifier stored on your phone.</li>
         <li>Usage counters (section 4) are deleted automatically after 90 days. To have them deleted sooner, or to delete your Firebase analytics data, write to us with the code shown in the app (Home &gt; "Your code").</li>
+        <li>To object to the measurement of insertion reliability, write to us with the code shown in the app (Home &gt; "Your code"). Your device will stop sending these results and technical signals, and we will delete those already received. We keep a non-reversible fingerprint of your device identifier for as long as the service operates to honour your objection.</li>
         <li>You can also ask us what data is linked to your device, or object to its use, at the address below.</li>
     </ul>
 
